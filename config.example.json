@@ -1,0 +1,18 @@
+{
+        "facebook": {
+                "email": "your_email@example.com",
+                "password": "your_password"
+        },
+        "groups": [
+                "https://www.facebook.com/groups/GROUP_ID_1/",
+                "https://www.facebook.com/groups/GROUP_ID_2/"
+        ],
+        "post": {
+                "content": "這是自動發文的內容,請修改為你想要發布的文字。"
+        },
+        "settings": {
+                "delayBetweenPosts": 5000,
+                "headless": false,
+                "manualLogin": false
+        }
+}

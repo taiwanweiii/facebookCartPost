@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Configuration files (contains sensitive data)
+config.json
+cookies.json
+
+# Puppeteer cache
+.cache/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
